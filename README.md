@@ -53,4 +53,4 @@ cargo clippy --all-targets -- -D warnings
 
 ## License
 
-This project is released under the [Unlicense](LICENSE). You may use, modify, and distribute it without restriction.
+This project is released under the [MIT License](LICENSE).
